@@ -1,0 +1,36 @@
+{
+    "bin": {"markode": "jdeploy-bundle/jdeploy.js"},
+    "author": "Tuan Small",
+    "description": "Parent for JavaFX starter project",
+    "main": "index.js",
+    "preferGlobal": true,
+    "repository": "",
+    "version": "1.0.0",
+    "jdeploy": {
+        "jdk": false,
+        "fallbackToUniversal": false,
+        "buildCommand": [
+            "./mvnw",
+            "package"
+        ],
+        "publishTargets": [{
+            "name": "github: https://github.com/tuanworlddev/markode",
+            "type": "GITHUB",
+            "url": "https://github.com/tuanworlddev/markode"
+        }],
+        "javaVersion": "25",
+        "jar": "target/markode-1.0-SNAPSHOT.jar",
+        "javafx": true,
+        "title": "markode",
+        "downloadPage": {"platforms": ["default"]},
+        "platformBundlesEnabled": false
+    },
+    "dependencies": {
+        "njre": "^0.2.0",
+        "shelljs": "^0.8.4"
+    },
+    "license": "ISC",
+    "name": "markode",
+    "files": ["jdeploy-bundle"],
+    "scripts": {"test": "echo \"Error: no test specified\" && exit 1"}
+}
